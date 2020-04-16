@@ -14,3 +14,7 @@
 **onDelete**: Cascade Action (Database-level)
 
 **columnDefinition**: DDL SQL snippet that starts after the column name and specifies the complete (non-portable!) column definition. This attribute enables the use of advanced RMDBS features. Using this attribute on @JoinColumn is necessary if you need slightly different column definitions for joining columns, for example regarding NULL/NOT NULL defaults. However by default a "columnDefinition" attribute on @Column also sets the related @JoinColumn's columnDefinition. This is necessary to make foreign keys work.
+
+---
+Пример связи:
+https://github.com/ErmolaevNV/DoctrineRusHelp/blob/master/Examples/ManyToOne_OneToMany.php
