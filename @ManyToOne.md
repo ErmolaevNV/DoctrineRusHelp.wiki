@@ -12,3 +12,7 @@
 **fetch**: One of LAZY or EAGER
 
 **inversedBy**:  атрибут inversedBy обозначает поле в объекте, являющемся обратной стороной отношения.
+
+---
+Пример связи:
+https://github.com/ErmolaevNV/DoctrineRusHelp/blob/master/Examples/ManyToOne_OneToMany.php
