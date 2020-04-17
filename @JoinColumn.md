@@ -17,4 +17,4 @@
 
 ---
 Пример связи:
-https://github.com/ErmolaevNV/DoctrineRusHelp/blob/master/Examples/ManyToOne_OneToMany.php
+https://github.com/ErmolaevNV/DoctrineRusHelp/blob/master/Examples/ManyToOneBidirectional.php
